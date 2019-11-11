@@ -4,7 +4,7 @@ Name:           perl-Carp
 # Keep 2-digit precision
 #Version:        %%(echo '%%{cpan_version}' | sed 's/\(\...\)\(.\)/\1.\2/')
 Version:        1.40
-Release:        366%{?dist}
+Release:        367%{?dist}
 Summary:        Alternative warn and die for modules
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -68,6 +68,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.40-367
+- Rebuild with enable hardening (bug #1636329)
+
 * Sat Feb 11 2017 Fedora Release Engineering <releng@fedoraproject.org> - 1.40-366
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_26_Mass_Rebuild
 
